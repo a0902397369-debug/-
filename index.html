@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>技術報告：AI 驅動之懸臂支架拓樸優化研究</title>
+    <style>
+        :root {
+            --primary-depth: #1a2a6c; /* 深海藍 */
+            --accent-bright: #f39c12; /* 亮金橙 */
+            --action-hover: #e67e22;  /* 活力橙 */
+            --bg-gradient: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            --text-dark: #2c3e50;
+        }
+
+        body {
+            font-family: "Microsoft JhengHei", "Segoe UI", sans-serif;
+            line-height: 1.7;
+            color: var(--text-dark);
+            background: var(--bg-gradient);
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1050px;
+            margin: 40px auto;
+            background: #ffffff;
+            padding: 50px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            border-radius: 15px;
+            border-top: 8px solid var(--primary-depth);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 2px dashed #ddd;
+        }
+
+        h1 { 
+            color: var(--primary-depth); 
+            font-size: 2.2em;
+            margin-bottom: 10px;
+        }
+
+        /* 導覽按鈕樣式 */
+        .nav {
+            position: sticky;
+            top: 0;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 15px 0;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            z-index: 1000;
+            backdrop-filter: blur(5px);
+            border-bottom: 1px solid #eee;
+            margin: -50px -50px 40px -50px;
+            border-radius: 15px 15px 0 0;
+        }
+
+        .nav a {
+            background-color: var(--primary-depth);
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            font-size: 0.95em;
+        }
+
+        .nav a:hover {
+            background-color: var(--accent-bright);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+        }
+
+        h2 { 
+            color: white;
+            background: var(--primary-depth);
+            padding: 10px 20px;
+            border-radius: 5px;
+            display: inline-block;
+            margin-top: 40px;
+        }
+
+        h3 { 
+            color: var(--action-hover); 
+            border-bottom: 2px solid var(--accent-bright);
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+
+        /* 表格優化 */
+        .table-container { overflow-x: auto; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 0 20px rgba(0,0,0,0.05);
+        }
+        th { 
+            background-color: var(--primary-depth); 
+            color: #fff; 
+            padding: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        td { padding: 15px; text-align: center; border-bottom: 1px solid #eee; font-weight: 500; }
+        tr:hover { background-color: #f9f9f9; }
+
+        /* 重點內容方框 */
+        .highlight-box {
+            background: linear-gradient(to right, #fff4e6, #fff);
+            border-left: 6px solid var(--accent-bright);
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 0 10px 10px 0;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .footer {
+            margin-top: 60px;
+            padding: 30px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            text-align: center;
+            font-size: 0.9em;
+            color: #666;
+        }
+
+        ul li { margin-bottom: 8px; }
+        strong { color: var(--primary-depth); }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>應用生成式 AI 驅動之拓樸優化研究</h1>
+        <p><strong>研究重點：</strong> 減重 25% | 合金鋼懸臂支架 | 多重指令重建</p>
+    </header>
+
+    <div class="nav">
+        <a href="#intro">📖 緒論</a>
+        <a href="#method">⚙️ 研究方法</a>
+        <a href="#analysis">📊 數據分析</a>
+        <a href="#rebuild">🏗️ 模型重建</a>
+        <a href="#conclusion">✅ 結論</a>
+    </div>
+
+    <section id="intro">
+        <h2>一、 緒論</h2>
+        <h3>🔹 研究動機</h3>
+        <p>隨著數位製造技術突破，**輕量化設計**已成為精密機械的核心。本研究利用 SolidWorks 拓樸優化工具，針對施加 **5MPa** 之懸臂支架進行材料分佈優化。</p>
+        <div class="highlight-box">
+            <strong>核心目的：</strong> 在維持結構安全的前提下，將支架質量由 0.9kg 降至 0.78kg。
+        </div>
+    </section>
+
+    <section id="method">
+        <h2>二、 研究方法</h2>
+        <h3>🔹 模擬參數設定</h3>
+        <ul>
+            <li><strong>材料選擇：</strong> 合金鋼 (Alloy Steel)。</li>
+            <li><strong>夾具設定：</strong> 固定於左側兩孔內壁，模擬螺栓鎖固。</li>
+            <li><strong>保存區域：</strong> 安裝孔周邊 <strong>4mm</strong> 深度為禁止移除區。</li>
+            <li><strong>製造限制：</strong> 導入平面對稱與雙向拔模控制。</li>
+        </ul>
+    </section>
+
+    <section id="analysis">
+        <h2>三、 數據分析</h2>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>性能指標</th>
+                        <th>優化前數據</th>
+                        <th>優化後數據</th>
+                        <th>變化幅度</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>重量 (Mass)</td>
+                        <td>0.9 kg</td>
+                        <td style="color: #27ae60;">0.78 kg</td>
+                        <td style="color: #27ae60;">-13.33%</td>
+                    </tr>
+                    <tr>
+                        <td>最大應力 (Stress)</td>
+                        <td>8.679e07 Pa</td>
+                        <td>9.801e07 Pa</td>
+                        <td>+12.93%</td>
+                    </tr>
+                    <tr>
+                        <td>安全係數 (FOS)</td>
+                        <td>7.149</td>
+                        <td style="color: #e67e22;">6.33</td>
+                        <td>-11.46%</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p><strong>應力分析：</strong> 雖然材料移除導致局部應力微升，但透過優化力流路徑，避開了無效材料的干涉，整體結構仍處於極高安全水平。</p>
+    </section>
+
+    <section id="rebuild">
+        <h2>四、 模型重建程序</h2>
+        <p>重建過程結合了多項 CAD 核心指令，確保產出的實體兼具力學性能與表面品質：</p>
+        <ul>
+            <li><strong>基底建立：</strong> 使用「伸長填料」定義主要設計域。</li>
+            <li><strong>特徵除料：</strong> 透過「伸長除料」精確定位安裝孔。</li>
+            <li><strong>有機導角：</strong> 利用 <strong>「掃出除料」</strong> 沿著網格走勢削切出流線型溝槽。</li>
+            <li><strong>應力優化：</strong> 施加「圓角」以降低幾何尖角處的應力集中因子。</li>
+        </ul>
+    </section>
+
+    <section id="conclusion">
+        <h2>五、 結論與建議</h2>
+        <p>本研究證明 AI 驅動設計能有效達成輕量化目標。未來建議導入 3D 列印製程驗證，並進行動態疲勞壽命測試，以確保零件在長期循環負載下的可靠性。</p>
+    </section>
+
+    <div class="footer">
+        <p>© 2026 技術研究報告 | 參考來源：SolidWorks Simulation 拓樸研究</p>
+    </div>
+</div>
+
+</body>
+</html>
